@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1427</width>
+    <height>874</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Meal Planner</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QGridLayout" name="gridLayout_4">
+    <item row="1" column="0" rowspan="5">
+     <widget class="QGroupBox" name="groupBox_3">
+      <property name="title">
+       <string>Inventory</string>
+      </property>
+      <layout class="QGridLayout" name="gridLayout_3">
+       <item row="0" column="1">
+        <widget class="QLineEdit" name="inventory_search_edit">
+         <property name="placeholderText">
+          <string>Search</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="2">
+        <widget class="QPushButton" name="inventory_search_btn">
+         <property name="text">
+          <string>Search</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="0">
+        <spacer name="horizontalSpacer_3">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>40</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="1" column="0" colspan="3">
+        <widget class="QTreeWidget" name="inventory_tree">
+         <property name="editTriggers">
+          <set>QAbstractItemView::NoEditTriggers</set>
+         </property>
+         <attribute name="headerMinimumSectionSize">
+          <number>50</number>
+         </attribute>
+         <attribute name="headerDefaultSectionSize">
+          <number>120</number>
+         </attribute>
+         <column>
+          <property name="text">
+           <string>Name</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Calories</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Protien</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Quantity</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Base units</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Select</string>
+          </property>
+         </column>
+         <item>
+          <property name="text">
+           <string>Meat</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Dairy</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Vegetable</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Fruit</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Condiment</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Spice</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Other</string>
+          </property>
+         </item>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item row="3" column="2" colspan="7">
+     <widget class="QGroupBox" name="groupBox">
+      <property name="title">
+       <string>Meal Plan</string>
+      </property>
+      <layout class="QGridLayout" name="gridLayout">
+       <item row="0" column="3">
+        <widget class="QPushButton" name="remove_recipe_btn">
+         <property name="sizePolicy">
+          <sizepolicy hsizetype="Preferred" vsizetype="Fixed">
+           <horstretch>0</horstretch>
+           <verstretch>0</verstretch>
+          </sizepolicy>
+         </property>
+         <property name="text">
+          <string>Remove Recipe </string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="4">
+        <widget class="QTreeWidget" name="meal_plan_tree">
+         <attribute name="headerMinimumSectionSize">
+          <number>270</number>
+         </attribute>
+         <attribute name="headerDefaultSectionSize">
+          <number>270</number>
+         </attribute>
+         <attribute name="headerStretchLastSection">
+          <bool>true</bool>
+         </attribute>
+         <column>
+          <property name="text">
+           <string>Name</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Select</string>
+          </property>
+         </column>
+         <item>
+          <property name="text">
+           <string>Breakfast</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Lunch</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Dinner</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Snack</string>
+          </property>
+         </item>
+        </widget>
+       </item>
+       <item row="0" column="0">
+        <spacer name="horizontalSpacer_4">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>40</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="0" column="2">
+        <widget class="QPushButton" name="meal_plan_save_btn">
+         <property name="text">
+          <string>Save Plan</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item row="5" column="2" colspan="7">
+     <widget class="QGroupBox" name="groupBox_2">
+      <property name="title">
+       <string>Recipes</string>
+      </property>
+      <layout class="QGridLayout" name="gridLayout_2">
+       <item row="0" column="0">
+        <widget class="QTreeWidget" name="recipe_tree">
+         <attribute name="headerCascadingSectionResizes">
+          <bool>false</bool>
+         </attribute>
+         <attribute name="headerMinimumSectionSize">
+          <number>150</number>
+         </attribute>
+         <attribute name="headerDefaultSectionSize">
+          <number>150</number>
+         </attribute>
+         <attribute name="headerShowSortIndicator" stdset="0">
+          <bool>true</bool>
+         </attribute>
+         <column>
+          <property name="text">
+           <string>Name</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Total Protien</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Total Calories</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Select</string>
+          </property>
+         </column>
+         <item>
+          <property name="text">
+           <string>Breakfast</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Lunch</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Dinner</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Snack</string>
+          </property>
+         </item>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item row="3" column="1">
+     <spacer name="horizontalSpacer_2">
+      <property name="orientation">
+       <enum>Qt::Horizontal</enum>
+      </property>
+      <property name="sizeType">
+       <enum>QSizePolicy::Minimum</enum>
+      </property>
+      <property name="sizeHint" stdset="0">
+       <size>
+        <width>40</width>
+        <height>20</height>
+       </size>
+      </property>
+     </spacer>
+    </item>
+    <item row="6" column="8">
+     <widget class="QPushButton" name="add_recipe_btn">
+      <property name="sizePolicy">
+       <sizepolicy hsizetype="Preferred" vsizetype="Fixed">
+        <horstretch>0</horstretch>
+        <verstretch>0</verstretch>
+       </sizepolicy>
+      </property>
+      <property name="palette">
+       <palette>
+        <active>
+         <colorrole role="Button">
+          <brush brushstyle="SolidPattern">
+           <color alpha="255">
+            <red>38</red>
+            <green>162</green>
+            <blue>105</blue>
+           </color>
+          </brush>
+         </colorrole>
+        </active>
+        <inactive>
+         <colorrole role="Button">
+          <brush brushstyle="SolidPattern">
+           <color alpha="255">
+            <red>239</red>
+            <green>239</green>
+            <blue>239</blue>
+           </color>
+          </brush>
+         </colorrole>
+        </inactive>
+        <disabled>
+         <colorrole role="Button">
+          <brush brushstyle="SolidPattern">
+           <color alpha="255">
+            <red>38</red>
+            <green>162</green>
+            <blue>105</blue>
+           </color>
+          </brush>
+         </colorrole>
+        </disabled>
+       </palette>
+      </property>
+      <property name="text">
+       <string>Add Recipe </string>
+      </property>
+     </widget>
+    </item>
+    <item row="0" column="2" colspan="4">
+     <widget class="QLabel" name="label">
+      <property name="text">
+       <string>Calorie Traget</string>
+      </property>
+     </widget>
+    </item>
+    <item row="6" column="4">
+     <spacer name="horizontalSpacer">
+      <property name="orientation">
+       <enum>Qt::Horizontal</enum>
+      </property>
+      <property name="sizeType">
+       <enum>QSizePolicy::Minimum</enum>
+      </property>
+      <property name="sizeHint" stdset="0">
+       <size>
+        <width>375</width>
+        <height>20</height>
+       </size>
+      </property>
+     </spacer>
+    </item>
+    <item row="2" column="6" colspan="3">
+     <widget class="QProgressBar" name="protien_progress">
+      <property name="value">
+       <number>24</number>
+      </property>
+     </widget>
+    </item>
+    <item row="0" column="6" rowspan="2" colspan="3">
+     <widget class="QProgressBar" name="calorie_progress">
+      <property name="value">
+       <number>24</number>
+      </property>
+     </widget>
+    </item>
+    <item row="2" column="2" colspan="4">
+     <widget class="QLabel" name="label_2">
+      <property name="text">
+       <string>Protien Traget</string>
+      </property>
+     </widget>
+    </item>
+    <item row="6" column="7">
+     <widget class="QPushButton" name="delete_recipe_btn">
+      <property name="palette">
+       <palette>
+        <active>
+         <colorrole role="Button">
+          <brush brushstyle="SolidPattern">
+           <color alpha="255">
+            <red>165</red>
+            <green>29</green>
+            <blue>45</blue>
+           </color>
+          </brush>
+         </colorrole>
+        </active>
+        <inactive>
+         <colorrole role="Button">
+          <brush brushstyle="SolidPattern">
+           <color alpha="255">
+            <red>239</red>
+            <green>239</green>
+            <blue>239</blue>
+           </color>
+          </brush>
+         </colorrole>
+        </inactive>
+        <disabled>
+         <colorrole role="Button">
+          <brush brushstyle="SolidPattern">
+           <color alpha="255">
+            <red>165</red>
+            <green>29</green>
+            <blue>45</blue>
+           </color>
+          </brush>
+         </colorrole>
+        </disabled>
+       </palette>
+      </property>
+      <property name="text">
+       <string>Delete Recipe</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1427</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="add_action">
+    <property name="title">
+     <string>Add</string>
+    </property>
+    <addaction name="actionInventory"/>
+    <addaction name="actionRecipe"/>
+   </widget>
+   <widget class="QMenu" name="edit_action">
+    <property name="enabled">
+     <bool>true</bool>
+    </property>
+    <property name="title">
+     <string>Edit</string>
+    </property>
+    <addaction name="editIngredients"/>
+    <addaction name="editRecipes"/>
+   </widget>
+   <addaction name="add_action"/>
+   <addaction name="edit_action"/>
+  </widget>
+  <action name="actionInventory">
+   <property name="text">
+    <string>Inventory</string>
+   </property>
+  </action>
+  <action name="actionRecipe">
+   <property name="text">
+    <string>Recipes</string>
+   </property>
+  </action>
+  <action name="editIngredients">
+   <property name="text">
+    <string>Edit Inventory</string>
+   </property>
+  </action>
+  <action name="editRecipes">
+   <property name="text">
+    <string>Edit Recipes</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
